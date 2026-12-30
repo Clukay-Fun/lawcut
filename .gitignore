@@ -1,0 +1,24 @@
+# 根目录也存放本地剪辑项目。仅允许共用文件进入版本库。
+/*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/requirements.txt
+!/法律口播模板/
+!/tests/
+
+# 共用目录里只跟踪 Python 源码，避免误收测试素材或导出文件。
+/法律口播模板/**
+/tests/**
+!/法律口播模板/**/
+!/tests/**/
+!/法律口播模板/**/*.py
+!/tests/**/*.py
+
+__pycache__/
+.venv/
+.DS_Store
+内容.py
+原视频/
+制作资料/
+成品/
